@@ -1,0 +1,10 @@
+{
+  "youtube": {
+    "titles": [
+      "Why Agentic Workflows is the Future of Multi-Agent Systems",
+      "Deep Dive: Agentic Workflows Architecture"
+    ],
+    "description": "We're deconstructing Agentic Workflows to understand the engineering behind the autonomy.\n\nTools Analyzed: New AI Agents\n\nKey Technical Pillars:\n- Programmatic Research\n- Multi-Agent Consensus\n- Logic Trace Auditing\n\nSource Code: [LINK]"
+  },
+  "linkedin": "If you aren't benchmarking your agents, you're just guessing.\n\nWe put Agentic Workflows through our load-test harness. The results reveal exactly where current LLM orchestration breaks.\n\nData-driven breakdown in the video. \ud83d\udc47\n\n#AIAgents #AgenticWorkflows #SystemArchitecture #Automation"
+}

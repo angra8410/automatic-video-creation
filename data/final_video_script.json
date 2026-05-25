@@ -1,0 +1,72 @@
+[
+  {
+    "section_name": "The Efficiency Hook",
+    "text": "Most AI systems are open-ended. They ship content and never look back. But in a high-authority niche, that's a waste of compute. Today, I'm showing you how to build an Adaptive Swarm—a system that learns from its own failures without a human in the loop.",
+    "visual_cue": "terminal_execution_zoom",
+    "visual_data": {
+      "target": "ADAPTIVE_SWARM_V1",
+      "layout": "split"
+    },
+    "duration_estimate": 15
+  },
+  {
+    "section_name": "The Closed-Loop Execution",
+    "text": "In an open-loop system, if your content doesn't resonate, your agents keep producing the same errors. We're breaking that cycle. By treating performance data as a primary input, we turn our content engine into a reinforcement learning environment. Watch the logic trace as the system self-corrects.",
+    "visual_cue": "logic_trace",
+    "visual_data": {
+      "target": "FEEDBACK_INGEST",
+      "steps": [
+        { "label": "METRIC_COLLECT", "status": "COMPLETE" },
+        { "label": "ROI_CALCULATION", "status": "ACTIVE" },
+        { "label": "PROMPT_INJECTION", "status": "PENDING" },
+        { "label": "SWARM_PIVOT", "status": "PENDING" }
+      ],
+      "layout": "centered"
+    },
+    "duration_estimate": 25
+  },
+  {
+    "section_name": "The Performance Monitor",
+    "text": "We've added a new node to our LangGraph: The Performance Monitor. It doesn't just read views; it calculates Token ROI. If a specific technical topic underperforms, it injects a 'Negative Constraint' into the Scout Agent's prompt for the next cycle. It’s autonomous strategy refinement.",
+    "visual_cue": "meta_stack_reveal",
+    "visual_data": {
+      "target": "ANALYTICS_NODE",
+      "layout": "centered"
+    },
+    "duration_estimate": 25
+  },
+  {
+    "section_name": "The Result: Adaptive Discovery",
+    "text": "Watch the pivot. The system noticed that our architectural breakdowns have a 4x higher retention rate than news summaries. It automatically shifts the Scout's search parameters. No strategy meeting required. The swarm has already adjusted to the market truth.",
+    "visual_cue": "performance_gauge",
+    "visual_data": {
+      "target": "STRATEGY_PIVOT",
+      "value": 92,
+      "layout": "split"
+    },
+    "duration_estimate": 20
+  },
+  {
+    "section_name": "Engineering Authority",
+    "text": "This is how you scale authority. You don't just work harder; you engineer a system that gets smarter with every byte of data it produces. The future of the Agentic.Arch isn't just automated—it's self-correcting. We are moving from content creators to system architects.",
+    "visual_cue": "metric_dashboard",
+    "visual_data": {
+      "target": "AUTHORITY_METRICS",
+      "latency": 450,
+      "roi": 88,
+      "throughput": 14,
+      "layout": "centered"
+    },
+    "duration_estimate": 20
+  },
+  {
+    "section_name": "Join the Vault",
+    "text": "I've added the blueprint for the Performance Monitor to the Enterprise Agentic Vault. Stop watching. Start building. Comment 'LOOP' below to get access. I'll see you in the vault.",
+    "visual_cue": "terminal_execution_zoom",
+    "visual_data": {
+      "target": "VAULT_ACCESS",
+      "layout": "centered"
+    },
+    "duration_estimate": 15
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "agentic-arch-visuals",
+  "version": "1.0.0",
+  "description": "Programmatic video engine for Agentic.Arch",
+  "main": "index.js",
+  "scripts": {
+    "start": "remotion preview src/index.tsx",
+    "build": "remotion render src/index.tsx CodeWalkthrough out/video.mp4"
+  },
+  "dependencies": {
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}

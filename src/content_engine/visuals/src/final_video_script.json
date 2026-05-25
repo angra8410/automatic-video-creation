@@ -1,0 +1,42 @@
+[
+  {
+    "section_name": "The Hook",
+    "text": "Stop theorizing about New AI Agentic Workflows. Most developers are stuck in the chat interface, but today we're deploying it into a production-ready, enterprise-grade environment. If you're not building real infrastructure, you're just playing with toys. We are here to architect defensive moats, and that starts with a clean, programmatic deployment of the New AI Agentic Workflows stack.",
+    "visual_cue": "terminal_execution_zoom",
+    "visual_data": {
+      "target": "New AI Agentic Workflows",
+      "layout": "split"
+    },
+    "duration_estimate": 20
+  },
+  {
+    "section_name": "The Blueprint",
+    "text": "Architecture is nothing without execution. We're wiring New AI Agentic Workflows into a multi-agent state machine that handles 1,000 concurrent requests per minute with near-zero latency. This isn't just a script; it's a modular engine built for scalability. We use a LangGraph-driven orchestrator to manage state across dozens of nodes, ensuring that New AI Agentic Workflows remains stable even under extreme load. This is the blueprint for sovereign technical authority.",
+    "visual_cue": "meta_stack_reveal",
+    "visual_data": {
+      "target": "VAULT_INFRASTRUCTURE",
+      "layout": "centered"
+    },
+    "duration_estimate": 40
+  },
+  {
+    "section_name": "Technical Setup",
+    "text": "Now, let's get into the actual setup. The secret is in the orchestration layer. We're going to clone the repository, initialize our environment, and spin up the docker containers. By containerizing New AI Agentic Workflows and using an asynchronous logic bridge, we eliminate the common bottlenecks found in standard, manual setups. Watch the terminal as we initialize the logic-bridge and verify the connection. This is where the theory becomes a live-fire system.",
+    "visual_cue": "terminal_execution_zoom",
+    "visual_data": {
+      "target": "New AI Agentic Workflows",
+      "layout": "split"
+    },
+    "duration_estimate": 40
+  },
+  {
+    "section_name": "The Outro",
+    "text": "Join the Agentic.Arch network to access the full deployment blueprints. Stop watching. Start building. Clone the repo below to run this sandbox yourself.",
+    "visual_cue": "terminal_execution_zoom",
+    "visual_data": {
+      "target": "VAULT_FINALIZED",
+      "layout": "centered"
+    },
+    "duration_estimate": 20
+  }
+]
